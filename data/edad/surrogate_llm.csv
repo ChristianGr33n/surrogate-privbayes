@@ -1,0 +1,1001 @@
+CCAA,SEXO,EDAD,ECIVIL,NACIO,ESTUDIO,D_1,VISI_2_1,MOVI_21_1,MOVI_22_1,MOVI_25_1
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Andalucia,Male,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Cataluna,Female,50-64 years,Single,Spanish,University studies,Good,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,16-34 years,Single,Foreign,Higher professional education,Very good,No,No,No,No
+Galicia,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,35-49 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Female,65-80 years,Married,Foreign,Secondary 1st stage,Fair,No,No,Yes,No
+Region de Murcia,Male,50-64 years,Separated,Spanish,Intermediate professional education,Good,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,16-34 years,Single,Double nationality,University studies,Very good,No,No,No,No
+Extremadura,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Principado de Asturias,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Cantabria,Female,35-49 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Comunidad Foral de Navarra,Male,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+La Rioja,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Ceuta,Male,16-34 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Melilla,Female,50-64 years,Divorced,Spanish,University studies,Fair,No,No,No,No
+Comunidad de Madrid,Male,65-80 years,Widowed,Spanish,Secondary 2nd stage,Fair,Yes,No,Yes,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,35-49 years,Single,Foreign,Intermediate professional education,Good,No,No,No,No
+Comunitat Valenciana,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Galicia,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,50-64 years,Married,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Male,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Canarias,Female,16-34 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,50-64 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Illes Balears,Male,35-49 years,Divorced,Foreign,Secondary 1st stage,Fair,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Cantabria,Female,50-64 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+La Rioja,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Ceuta,Female,35-49 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Melilla,Male,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Comunidad de Madrid,Female,50-64 years,Divorced,Foreign,Higher professional education,Good,No,No,No,No
+Andalucia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Female,65-80 years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Comunitat Valenciana,Male,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Galicia,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Pais Vasco,Male,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Castilla y Leon,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Canarias,Male,80+ years,Married,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Aragon,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Region de Murcia,Female,65-80 years,Widowed,Spanish,Secondary 1st stage,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Male,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Illes Balears,Female,80+ years,Widowed,Foreign,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Single,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Foreign,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,35-49 years,Divorced,Spanish,Higher professional education,Good,No,No,No,No
+Galicia,Male,65-80 years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Aragon,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Illes Balears,Female,50-64 years,Separated,Foreign,Primary or equivalent,Good,No,No,No,No
+Canarias,Male,65-80 years,Married,Spanish,Intermediate professional education,Fair,No,Yes,Yes,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Extremadura,Male,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Region de Murcia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad Foral de Navarra,Male,50-64 years,Divorced,Spanish,University studies,Very good,No,No,No,No
+Cantabria,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+La Rioja,Male,16-34 years,Single,Double nationality,Secondary 2nd stage,Good,No,No,No,No
+Principado de Asturias,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Ceuta,Male,50-64 years,Single,Spanish,Primary or equivalent,Poor,No,Yes,Yes,No
+Melilla,Female,35-49 years,Married,Foreign,Incomplete primary,Good,No,No,No,No
+Cataluna,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Andalucia,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Galicia,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Castilla y Leon,Female,65-80 years,Married,Spanish,Intermediate professional education,Fair,No,No,Yes,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Aragon,Female,50-64 years,Single,Foreign,Higher professional education,Good,No,No,No,No
+Illes Balears,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Canarias,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Extremadura,Female,65-80 years,Widowed,Spanish,Secondary 1st stage,Poor,Yes,Yes,Yes,No
+Region de Murcia,Male,16-34 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,50-64 years,Married,Spanish,University studies,Very good,No,No,No,No
+Cantabria,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+La Rioja,Female,35-49 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Ceuta,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Melilla,Male,16-34 years,Single,Double nationality,Secondary 1st stage,Very good,No,No,No,No
+Cataluna,Female,50-64 years,Divorced,Spanish,Higher professional education,Good,No,No,No,No
+Comunidad de Madrid,Male,80+ years,Widowed,Spanish,University studies,Poor,Yes,Yes,Yes,Yes
+Andalucia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Male,50-64 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Galicia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Male,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Pais Vasco,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Aragon,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Female,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Canarias,Male,50-64 years,Divorced,Spanish,Secondary 1st stage,Good,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Extremadura,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Single,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Foreign,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,Yes,No,Yes,No
+Pais Vasco,Male,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Female,50-64 years,Divorced,Spanish,Intermediate professional education,Fair,No,No,No,No
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,Yes,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,50-64 years,Separated,Foreign,Secondary 1st stage,Fair,No,No,No,No
+Illes Balears,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Extremadura,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Cantabria,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+La Rioja,Female,80+ years,Married,Spanish,Primary or equivalent,Fair,Yes,No,Yes,No
+Ceuta,Male,16-34 years,Single,Double nationality,Secondary 1st stage,Good,No,No,No,No
+Melilla,Female,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Cataluna,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Female,65-80 years,Divorced,Foreign,University studies,Good,No,No,No,No
+Andalucia,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Galicia,Male,50-64 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Pais Vasco,Female,65-80 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Castilla y Leon,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Aragon,Female,0-15 years,Single,Spanish,Cannot read or write,Very good,No,No,No,No
+Canarias,Male,35-49 years,Single,Spanish,University studies,Good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,Yes,No,Yes,No
+Principado de Asturias,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Region de Murcia,Female,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Illes Balears,Male,50-64 years,Divorced,Spanish,Intermediate professional education,Fair,No,No,No,No
+Extremadura,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Comunidad Foral de Navarra,Male,80+ years,Married,Spanish,Secondary 1st stage,Poor,Yes,Yes,Yes,Yes
+Cantabria,Female,50-64 years,Married,Spanish,University studies,Good,No,No,No,No
+La Rioja,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Ceuta,Female,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Melilla,Male,16-34 years,Single,Foreign,Secondary 1st stage,Very good,No,No,No,No
+Cataluna,Female,50-64 years,Single,Spanish,University studies,Good,No,No,No,No
+Comunidad de Madrid,Male,80+ years,Widowed,Spanish,Higher professional education,Poor,Yes,Yes,Yes,Yes
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Galicia,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Pais Vasco,Male,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Castilla y Leon,Female,65-80 years,Married,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+Aragon,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Canarias,Female,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Castilla-La Mancha,Male,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,Yes,No,Yes,No
+Region de Murcia,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Divorced,Foreign,Secondary 1st stage,Fair,No,No,Yes,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Female,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Galicia,Male,65-80 years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,No
+Aragon,Male,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Female,50-64 years,Separated,Foreign,Intermediate professional education,Fair,No,No,Yes,No
+Castilla-La Mancha,Male,80+ years,Married,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,No,Yes,Yes,Yes
+Region de Murcia,Male,50-64 years,Divorced,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Comunidad Foral de Navarra,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,Yes,No
+Cantabria,Male,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+La Rioja,Female,35-49 years,Married,Spanish,University studies,Good,No,No,No,No
+Ceuta,Male,50-64 years,Single,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+Melilla,Female,16-34 years,Single,Double nationality,Higher professional education,Very good,No,No,No,No
+Cataluna,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Female,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Andalucia,Male,35-49 years,Divorced,Spanish,Primary or equivalent,Fair,No,No,No,No
+Pais Vasco,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,50-64 years,Single,Foreign,Intermediate professional education,Good,No,No,No,No
+Galicia,Female,65-80 years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Castilla y Leon,Male,80+ years,Married,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Aragon,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Canarias,Male,50-64 years,Married,Foreign,Secondary 1st stage,Fair,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Illes Balears,Female,35-49 years,Divorced,Foreign,Higher professional education,Good,No,No,No,No
+Extremadura,Male,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Cantabria,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+La Rioja,Male,80+ years,Married,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Ceuta,Female,35-49 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Melilla,Male,50-64 years,Married,Double nationality,Secondary 1st stage,Fair,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,No,Yes,Yes,Yes
+Comunidad de Madrid,Male,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Andalucia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,Yes,No,Yes,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Female,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Galicia,Male,65-80 years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Aragon,Male,35-49 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Canarias,Female,50-64 years,Married,Foreign,Secondary 1st stage,Fair,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Illes Balears,Male,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Andalucia,Female,50-64 years,Divorced,Foreign,Secondary 1st stage,Good,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Pais Vasco,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Male,35-49 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Female,50-64 years,Separated,Spanish,Intermediate professional education,Fair,No,No,Yes,No
+Aragon,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,0-15 years,Single,Foreign,Incomplete primary,Very good,No,No,No,No
+Cantabria,Female,65-80 years,Widowed,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Extremadura,Male,50-64 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Region de Murcia,Female,16-34 years,Single,Double nationality,Higher professional education,Very good,No,No,No,No
+Comunidad Foral de Navarra,Male,80+ years,Married,Spanish,University studies,Fair,Yes,Yes,Yes,Yes
+La Rioja,Female,35-49 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Ceuta,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,No,Yes,Yes,No
+Melilla,Female,50-64 years,Married,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Comunidad de Madrid,Male,80+ years,Widowed,Spanish,University studies,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Andalucia,Male,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Comunitat Valenciana,Female,65-80 years,Married,Foreign,Primary or equivalent,Fair,No,No,Yes,No
+Galicia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,50-64 years,Married,Spanish,University studies,Good,No,No,No,No
+Castilla y Leon,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Canarias,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Aragon,Female,50-64 years,Divorced,Spanish,Secondary 1st stage,Good,No,No,No,No
+Principado de Asturias,Male,65-80 years,Married,Spanish,Intermediate professional education,Fair,No,No,Yes,No
+Illes Balears,Female,35-49 years,Single,Foreign,University studies,Good,No,No,No,No
+Cantabria,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Extremadura,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Region de Murcia,Male,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+La Rioja,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Ceuta,Female,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Melilla,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Comunidad de Madrid,Female,65-80 years,Widowed,Spanish,Secondary 2nd stage,Fair,No,No,Yes,No
+Cataluna,Male,50-64 years,Divorced,Foreign,University studies,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,16-34 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,University studies,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Canarias,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Aragon,Male,35-49 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Principado de Asturias,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Illes Balears,Male,50-64 years,Divorced,Spanish,Higher professional education,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,50-64 years,Divorced,Foreign,Secondary 1st stage,Fair,No,Yes,Yes,No
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Secondary 2nd stage,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Aragon,Male,16-34 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Canarias,Male,50-64 years,Separated,Foreign,Primary or equivalent,Fair,No,No,Yes,No
+Illes Balears,Female,65-80 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Principado de Asturias,Male,80+ years,Married,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Comunidad Foral de Navarra,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,Yes,Yes,Yes,No
+Extremadura,Female,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Cantabria,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+La Rioja,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Ceuta,Male,50-64 years,Married,Double nationality,Secondary 1st stage,Good,No,No,No,No
+Melilla,Female,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Andalucia,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Cataluna,Female,50-64 years,Single,Foreign,University studies,Good,No,No,No,No
+Comunidad de Madrid,Male,80+ years,Widowed,Spanish,Secondary 2nd stage,Poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,No
+Galicia,Male,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Pais Vasco,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Aragon,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Castilla-La Mancha,Male,50-64 years,Divorced,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Canarias,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Principado de Asturias,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Region de Murcia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Female,50-64 years,Married,Spanish,University studies,Good,No,No,No,No
+Extremadura,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Cantabria,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+La Rioja,Male,35-49 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Ceuta,Female,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Melilla,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Comunidad de Madrid,Female,50-64 years,Divorced,Spanish,Higher professional education,Fair,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Pais Vasco,Male,50-64 years,Married,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Aragon,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,No,No
+Canarias,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Female,16-34 years,Single,Foreign,Intermediate professional education,Very good,No,No,No,No
+Principado de Asturias,Male,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Single,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Foreign,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Pais Vasco,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+Canarias,Female,35-49 years,Single,Spanish,University studies,Good,No,No,No,No
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,35-49 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Illes Balears,Female,65-80 years,Divorced,Double nationality,Intermediate professional education,Fair,No,No,Yes,No
+Extremadura,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cantabria,Female,50-64 years,Separated,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+La Rioja,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Ceuta,Male,16-34 years,Single,Spanish,Secondary 1st stage,Very good,No,No,No,No
+Melilla,Female,35-49 years,Married,Spanish,University studies,Good,No,No,No,No
+Cataluna,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Female,65-80 years,Married,Foreign,Higher professional education,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,50-64 years,Divorced,Spanish,Intermediate professional education,Fair,No,No,No,No
+Galicia,Female,50-64 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Pais Vasco,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Castilla y Leon,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Aragon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Canarias,Male,16-34 years,Single,Spanish,Secondary 1st stage,Very good,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,No,No
+Region de Murcia,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Illes Balears,Male,35-49 years,Single,Foreign,University studies,Good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cantabria,Male,50-64 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+La Rioja,Male,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Ceuta,Female,35-49 years,Single,Spanish,University studies,Good,No,No,No,No
+Melilla,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Cataluna,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Comunidad de Madrid,Male,80+ years,Widowed,Spanish,Secondary 2nd stage,Poor,Yes,Yes,Yes,Yes
+Andalucia,Male,50-64 years,Divorced,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Galicia,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Pais Vasco,Female,50-64 years,Married,Spanish,University studies,Good,No,No,No,No
+Castilla y Leon,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Aragon,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Canarias,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Male,50-64 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Secondary 2nd stage,Fair,No,No,Yes,No
+Region de Murcia,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Single,Foreign,Secondary 1st stage,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Pais Vasco,Male,35-49 years,Single,Double nationality,Higher professional education,Good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Castilla-La Mancha,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Canarias,Female,50-64 years,Divorced,Foreign,Intermediate professional education,Fair,No,No,Yes,No
+Aragon,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,50-64 years,Separated,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Illes Balears,Female,65-80 years,Married,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Extremadura,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Cantabria,Male,65-80 years,Widowed,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+La Rioja,Female,0-15 years,Single,Spanish,Incomplete primary,Very good,No,No,No,No
+Ceuta,Male,50-64 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Melilla,Female,16-34 years,Single,Double nationality,Secondary 2nd stage,Good,No,No,No,No
+Andalucia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Secondary 1st stage,Poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,35-49 years,Divorced,Spanish,Higher professional education,Good,No,No,No,No
+Galicia,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Pais Vasco,Female,50-64 years,Married,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Canarias,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,50-64 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Region de Murcia,Female,35-49 years,Married,Foreign,Secondary 1st stage,Good,No,No,No,No
+Illes Balears,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Extremadura,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Male,50-64 years,Married,Spanish,University studies,Very good,No,No,No,No
+Cantabria,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+La Rioja,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Ceuta,Female,35-49 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Melilla,Male,50-64 years,Divorced,Double nationality,Secondary 1st stage,Fair,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Comunidad de Madrid,Female,50-64 years,Single,Foreign,Intermediate professional education,Fair,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Pais Vasco,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Male,50-64 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Canarias,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Aragon,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,50-64 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Single,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Pais Vasco,Male,35-49 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Canarias,Female,65-80 years,Divorced,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Castilla-La Mancha,Male,50-64 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Region de Murcia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,65-80 years,Married,Foreign,Secondary 2nd stage,Fair,No,Yes,Yes,No
+Extremadura,Female,50-64 years,Separated,Spanish,Intermediate professional education,Poor,No,Yes,Yes,Yes
+Principado de Asturias,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Cantabria,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+La Rioja,Male,65-80 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,Yes
+Ceuta,Male,16-34 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Melilla,Female,50-64 years,Married,Double nationality,Secondary 2nd stage,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad de Madrid,Female,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Comunitat Valenciana,Male,50-64 years,Divorced,Spanish,Secondary 1st stage,Poor,No,Yes,Yes,No
+Galicia,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Pais Vasco,Male,65-80 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Castilla y Leon,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Canarias,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Region de Murcia,Male,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Illes Balears,Female,16-34 years,Single,Foreign,Higher professional education,Good,No,No,No,No
+Extremadura,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Cantabria,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Poor,No,Yes,Yes,Yes
+La Rioja,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Ceuta,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Melilla,Male,16-34 years,Single,Double nationality,Secondary 1st stage,Good,No,No,No,No
+Andalucia,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Fair,No,No,Yes,No
+Cataluna,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,50-64 years,Single,Foreign,University studies,Good,No,No,No,No
+Comunitat Valenciana,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Galicia,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Male,65-80 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Aragon,Female,50-64 years,Divorced,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Canarias,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Region de Murcia,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Illes Balears,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Single,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,35-49 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Pais Vasco,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,65-80 years,Married,Spanish,Intermediate professional education,Fair,No,Yes,Yes,No
+Canarias,Female,50-64 years,Divorced,Foreign,Primary or equivalent,Poor,No,No,Yes,No
+Principado de Asturias,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Female,65-80 years,Widowed,Spanish,Cannot read or write,Fair,Yes,Yes,Yes,No
+Region de Murcia,Male,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Illes Balears,Female,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Extremadura,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Female,50-64 years,Married,Spanish,University studies,Good,No,No,No,No
+Cantabria,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Fair,No,No,Yes,No
+La Rioja,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Ceuta,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Melilla,Female,35-49 years,Married,Double nationality,Secondary 2nd stage,Good,No,No,No,No
+Cataluna,Male,50-64 years,Divorced,Spanish,Intermediate professional education,Fair,No,No,No,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Andalucia,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Female,16-34 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Galicia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,50-64 years,Separated,Spanish,University studies,Good,No,No,No,No
+Castilla y Leon,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Aragon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Canarias,Male,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Principado de Asturias,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Castilla-La Mancha,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Illes Balears,Male,50-64 years,Divorced,Foreign,Intermediate professional education,Fair,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Male,65-80 years,Married,Spanish,Higher professional education,Good,No,No,Yes,No
+Cantabria,Female,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+La Rioja,Male,50-64 years,Married,Spanish,Primary or equivalent,Fair,No,No,No,No
+Ceuta,Female,65-80 years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Melilla,Male,16-34 years,Single,Double nationality,University studies,Very good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,50-64 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Galicia,Female,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Pais Vasco,Male,16-34 years,Single,Foreign,Intermediate professional education,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Aragon,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Canarias,Female,50-64 years,Divorced,Foreign,Secondary 1st stage,Poor,No,No,Yes,No
+Principado de Asturias,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,Yes,Yes,Yes,No
+Region de Murcia,Male,35-49 years,Single,Spanish,University studies,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,50-64 years,Divorced,Foreign,Secondary 1st stage,Fair,No,No,Yes,No
+Pais Vasco,Female,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Galicia,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,65-80 years,Single,Spanish,Intermediate professional education,Fair,No,Yes,Yes,No
+Aragon,Male,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Canarias,Female,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Region de Murcia,Male,50-64 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,16-34 years,Single,Double nationality,University studies,Very good,No,No,No,No
+Extremadura,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Principado de Asturias,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Cantabria,Female,50-64 years,Divorced,Spanish,Secondary 1st stage,Good,No,No,No,No
+La Rioja,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad Foral de Navarra,Female,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Ceuta,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Melilla,Female,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Foreign,Secondary 1st stage,Fair,No,No,Yes,No
+Andalucia,Female,0-15 years,Single,Spanish,Incomplete primary,Good,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Galicia,Female,50-64 years,Separated,Spanish,University studies,Good,No,No,No,No
+Pais Vasco,Male,35-49 years,Married,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Canarias,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Region de Murcia,Female,16-34 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Castilla-La Mancha,Male,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Female,35-49 years,Divorced,Foreign,University studies,Good,No,No,No,No
+Extremadura,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Cantabria,Male,16-34 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+La Rioja,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Ceuta,Female,35-49 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Melilla,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Comunidad de Madrid,Male,50-64 years,Divorced,Spanish,University studies,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Andalucia,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunitat Valenciana,Female,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Galicia,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Castilla y Leon,Male,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Canarias,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Aragon,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Female,50-64 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Andalucia,Female,50-64 years,Divorced,Spanish,Secondary 1st stage,Good,No,No,No,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,University studies,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Female,35-49 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Galicia,Male,65-80 years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,Yes,No,Yes,No
+Aragon,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Canarias,Female,50-64 years,Separated,Spanish,Primary or equivalent,Fair,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Secondary 1st stage,Good,No,No,Yes,No
+Illes Balears,Male,35-49 years,Single,Foreign,University studies,Very good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,50-64 years,Married,Spanish,Intermediate professional education,Fair,No,No,No,No
+Comunidad Foral de Navarra,Female,16-34 years,Single,Spanish,University studies,Good,No,No,No,No
+Cantabria,Male,65-80 years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+La Rioja,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Ceuta,Male,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Melilla,Female,0-15 years,Single,Spanish,Cannot read or write,Very good,No,No,No,No
+Andalucia,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Cataluna,Female,65-80 years,Married,Foreign,Secondary 1st stage,Fair,No,No,No,No
+Comunidad de Madrid,Male,50-64 years,Divorced,Spanish,University studies,Good,No,No,No,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Pais Vasco,Male,80+ years,Married,Spanish,Secondary 2nd stage,Poor,Yes,Yes,Yes,No
+Aragon,Female,50-64 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Canarias,Male,35-49 years,Separated,Spanish,Primary or equivalent,Fair,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Illes Balears,Female,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Extremadura,Male,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Male,35-49 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Cantabria,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+La Rioja,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+Ceuta,Female,16-34 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Melilla,Male,50-64 years,Divorced,Spanish,Primary or equivalent,Fair,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,University studies,Good,No,No,Yes,No
+Comunidad de Madrid,Female,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,50-64 years,Married,Spanish,Primary or equivalent,Fair,No,No,No,No
+Castilla y Leon,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Fair,No,No,Yes,No
+Pais Vasco,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Canarias,Female,50-64 years,Divorced,Foreign,Intermediate professional education,Good,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Illes Balears,Male,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad de Madrid,Female,50-64 years,Single,Spanish,University studies,Good,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Pais Vasco,Male,35-49 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Castilla y Leon,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,Yes,Yes,Yes,No
+Aragon,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Canarias,Female,50-64 years,Divorced,Foreign,Secondary 1st stage,Fair,No,No,No,No
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,16-34 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Illes Balears,Female,35-49 years,Single,Foreign,University studies,Good,No,No,No,No
+Extremadura,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Cantabria,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+La Rioja,Male,50-64 years,Separated,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Ceuta,Male,16-34 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Melilla,Female,35-49 years,Married,Double nationality,Secondary 2nd stage,Good,No,No,No,No
+Andalucia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Cataluna,Male,80+ years,Widowed,Spanish,Secondary 1st stage,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,University studies,Fair,Yes,Yes,Yes,No
+Comunitat Valenciana,Male,50-64 years,Divorced,Spanish,Higher professional education,Good,No,No,No,No
+Galicia,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,No,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Secondary 2nd stage,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Aragon,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,Yes,No,Yes,No
+Canarias,Male,35-49 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Region de Murcia,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Illes Balears,Male,50-64 years,Married,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cantabria,Male,35-49 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+La Rioja,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad Foral de Navarra,Male,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Ceuta,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Melilla,Male,16-34 years,Single,Double nationality,Intermediate professional education,Very good,No,No,No,No
+Andalucia,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Cataluna,Female,50-64 years,Single,Spanish,University studies,Good,No,No,No,No
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,Higher professional education,Fair,No,No,Yes,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Galicia,Male,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Pais Vasco,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Castilla y Leon,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Aragon,Female,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,No
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Principado de Asturias,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Region de Murcia,Male,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Fair,No,No,Yes,No
+Andalucia,Female,50-64 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Pais Vasco,Male,35-49 years,Divorced,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+Castilla y Leon,Female,65-80 years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,No
+Aragon,Male,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Canarias,Female,50-64 years,Separated,Foreign,Primary or equivalent,Fair,No,No,Yes,No
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Region de Murcia,Female,0-15 years,Single,Spanish,Cannot read or write,Very good,No,No,No,No
+Illes Balears,Male,16-34 years,Single,Foreign,Intermediate professional education,Good,No,No,No,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Extremadura,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+Cantabria,Female,65-80 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+La Rioja,Male,35-49 years,Single,Double nationality,University studies,Very good,No,No,No,No
+Comunidad Foral de Navarra,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Ceuta,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Melilla,Female,50-64 years,Married,Spanish,Primary or equivalent,Fair,No,No,No,No
+Andalucia,Male,80+ years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,No
+Cataluna,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad de Madrid,Male,16-34 years,Single,Foreign,Higher professional education,Very good,No,No,No,No
+Comunitat Valenciana,Female,35-49 years,Divorced,Spanish,University studies,Good,No,No,No,No
+Galicia,Male,80+ years,Married,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,50-64 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Castilla y Leon,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Aragon,Female,16-34 years,Single,Foreign,Intermediate professional education,Very good,No,No,No,No
+Canarias,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Region de Murcia,Male,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Illes Balears,Female,50-64 years,Separated,Foreign,Primary or equivalent,Fair,No,No,No,No
+Principado de Asturias,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Extremadura,Female,65-80 years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Cantabria,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+La Rioja,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Male,65-80 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Ceuta,Female,35-49 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Melilla,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Andalucia,Female,16-34 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Cataluna,Male,50-64 years,Divorced,Spanish,Primary or equivalent,Fair,No,No,No,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,Yes,No
+Galicia,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,50-64 years,Married,Spanish,Intermediate professional education,Fair,No,No,No,No
+Aragon,Male,65-80 years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Canarias,Female,16-34 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Illes Balears,Male,35-49 years,Single,Double nationality,Higher professional education,Very good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Fair,No,No,Yes,No
+Andalucia,Female,50-64 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Comunitat Valenciana,Male,80+ years,Widowed,Foreign,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Pais Vasco,Male,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Canarias,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Region de Murcia,Male,50-64 years,Divorced,Spanish,Intermediate professional education,Good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Poor,No,Yes,Yes,Yes
+Illes Balears,Female,35-49 years,Single,Double nationality,University studies,Very good,No,No,No,No
+Cantabria,Male,80+ years,Widowed,Spanish,Secondary 1st stage,Fair,Yes,Yes,Yes,No
+Extremadura,Female,50-64 years,Separated,Spanish,Incomplete primary,Fair,No,No,No,No
+Comunidad Foral de Navarra,Male,16-34 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+La Rioja,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Ceuta,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Melilla,Female,35-49 years,Married,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Andalucia,Male,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Female,65-80 years,Single,Spanish,University studies,Good,No,No,No,No
+Comunidad de Madrid,Male,50-64 years,Divorced,Foreign,Intermediate professional education,Fair,No,No,No,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Galicia,Male,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,Yes,Yes,No
+Pais Vasco,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Canarias,Female,50-64 years,Separated,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Castilla-La Mancha,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Region de Murcia,Female,35-49 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Aragon,Male,50-64 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,65-80 years,Married,Foreign,Primary or equivalent,Fair,No,Yes,Yes,No
+Cantabria,Female,50-64 years,Divorced,Spanish,University studies,Good,No,No,No,No
+Extremadura,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+La Rioja,Male,35-49 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Ceuta,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Melilla,Male,16-34 years,Single,Double nationality,Secondary 2nd stage,Very good,No,No,No,No
+Andalucia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Cataluna,Male,50-64 years,Divorced,Spanish,Higher professional education,Good,No,No,No,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,65-80 years,Married,Foreign,Secondary 1st stage,Fair,No,No,Yes,No
+Galicia,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,Yes,No
+Canarias,Male,50-64 years,Single,Foreign,Intermediate professional education,Fair,No,No,No,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Region de Murcia,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Aragon,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Principado de Asturias,Male,50-64 years,Divorced,Spanish,Secondary 1st stage,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Fair,No,No,Yes,No
+Andalucia,Female,50-64 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunitat Valenciana,Female,80+ years,Widowed,Foreign,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Male,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Pais Vasco,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,16-34 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Canarias,Female,50-64 years,Divorced,Spanish,Intermediate professional education,Fair,No,No,Yes,No
+Castilla-La Mancha,Male,80+ years,Married,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Extremadura,Male,0-15 years,Single,Spanish,Cannot read or write,Very good,No,No,No,No
+Illes Balears,Female,35-49 years,Separated,Double nationality,University studies,Good,No,No,No,No
+Principado de Asturias,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Cantabria,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Comunidad Foral de Navarra,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+La Rioja,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Ceuta,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Melilla,Female,35-49 years,Married,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Cataluna,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Comunidad de Madrid,Female,80+ years,Single,Spanish,University studies,Fair,No,Yes,Yes,Yes
+Andalucia,Male,50-64 years,Married,Spanish,Intermediate professional education,Fair,No,No,No,No
+Comunitat Valenciana,Female,16-34 years,Single,Double nationality,Secondary 1st stage,Good,No,No,No,No
+Galicia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,Yes,No
+Castilla y Leon,Male,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Canarias,Male,50-64 years,Divorced,Foreign,Secondary 2nd stage,Fair,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Region de Murcia,Male,16-34 years,Single,Spanish,Intermediate professional education,Good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,35-49 years,Married,Foreign,University studies,Very good,No,No,No,No
+Principado de Asturias,Female,50-64 years,Separated,Spanish,Secondary 1st stage,Good,No,No,No,No
+Cantabria,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+La Rioja,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Ceuta,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Melilla,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Female,35-49 years,Divorced,Spanish,University studies,Good,No,No,No,No
+Comunidad de Madrid,Male,65-80 years,Married,Foreign,Intermediate professional education,Fair,No,No,Yes,No
+Andalucia,Female,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,0-15 years,Single,Spanish,Cannot read or write,Very good,No,No,No,No
+Galicia,Female,50-64 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Pais Vasco,Male,80+ years,Married,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Aragon,Male,16-34 years,Single,Double nationality,Secondary 2nd stage,Very good,No,No,No,No
+Canarias,Female,35-49 years,Separated,Spanish,Higher professional education,Good,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,50-64 years,Married,Spanish,Intermediate professional education,Fair,No,No,No,No
+Extremadura,Male,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,No,Yes,Yes,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,50-64 years,Divorced,Foreign,Secondary 1st stage,Fair,No,No,Yes,No
+Pais Vasco,Female,65-80 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Galicia,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,Yes,No,Yes,No
+Aragon,Male,35-49 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Canarias,Female,50-64 years,Separated,Spanish,Intermediate professional education,Fair,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Female,16-34 years,Single,Double nationality,University studies,Very good,No,No,No,No
+Region de Murcia,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Male,50-64 years,Single,Spanish,University studies,Good,No,No,No,No
+Cantabria,Female,65-80 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Extremadura,Male,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+La Rioja,Female,50-64 years,Divorced,Foreign,Secondary 2nd stage,Fair,No,No,No,No
+Ceuta,Male,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Melilla,Female,35-49 years,Married,Spanish,University studies,Good,No,No,No,No
+Cataluna,Male,65-80 years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,Secondary 1st stage,Very poor,Yes,Yes,Yes,Yes
+Andalucia,Male,50-64 years,Single,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+Comunitat Valenciana,Female,65-80 years,Widowed,Foreign,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Galicia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Male,65-80 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Primary or equivalent,Fair,Yes,Yes,Yes,No
+Canarias,Male,35-49 years,Divorced,Foreign,Secondary 1st stage,Good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Incomplete primary,Fair,No,No,Yes,No
+Illes Balears,Male,50-64 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Region de Murcia,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Comunidad Foral de Navarra,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Cantabria,Male,50-64 years,Separated,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+La Rioja,Male,16-34 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Ceuta,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Melilla,Male,50-64 years,Married,Foreign,Primary or equivalent,Good,No,No,No,No
+Cataluna,Female,50-64 years,Divorced,Spanish,University studies,Good,No,No,No,No
+Comunidad de Madrid,Male,80+ years,Widowed,Spanish,Secondary 2nd stage,Poor,Yes,Yes,Yes,Yes
+Andalucia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Male,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Pais Vasco,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,50-64 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Aragon,Male,65-80 years,Married,Spanish,Intermediate professional education,Fair,No,No,No,No
+Canarias,Female,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Illes Balears,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,Yes,No,Yes,No
+Region de Murcia,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Divorced,Foreign,Secondary 1st stage,Fair,No,No,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,Yes,Yes,Yes,No
+Pais Vasco,Male,35-49 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Female,50-64 years,Separated,Spanish,Intermediate professional education,Fair,No,No,Yes,No
+Region de Murcia,Male,65-80 years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,50-64 years,Single,Double nationality,Secondary 1st stage,Good,No,No,No,No
+Extremadura,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Principado de Asturias,Male,80+ years,Widowed,Spanish,Secondary 2nd stage,Poor,Yes,Yes,Yes,Yes
+Cantabria,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Comunidad Foral de Navarra,Male,50-64 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+La Rioja,Female,65-80 years,Widowed,Spanish,Incomplete primary,Fair,Yes,No,Yes,No
+Ceuta,Male,35-49 years,Single,Spanish,Secondary 1st stage,Good,No,No,No,No
+Melilla,Female,16-34 years,Single,Foreign,Intermediate professional education,Very good,No,No,No,No
+Andalucia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Cataluna,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Comunidad de Madrid,Male,50-64 years,Divorced,Spanish,University studies,Good,No,No,No,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Galicia,Male,65-80 years,Married,Spanish,Secondary 1st stage,Fair,Yes,No,Yes,No
+Pais Vasco,Female,50-64 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Aragon,Female,35-49 years,Married,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Male,16-34 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Region de Murcia,Female,65-80 years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Male,50-64 years,Married,Spanish,Primary or equivalent,Fair,No,No,No,No
+Illes Balears,Female,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Extremadura,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Female,65-80 years,Widowed,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Cantabria,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+La Rioja,Male,35-49 years,Single,Spanish,Higher professional education,Good,No,No,No,No
+Ceuta,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Melilla,Male,50-64 years,Married,Foreign,Intermediate professional education,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Comunidad de Madrid,Female,65-80 years,Divorced,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,50-64 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Pais Vasco,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,Yes,Yes,Yes,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,50-64 years,Single,Foreign,Higher professional education,Good,No,No,No,No
+Canarias,Female,35-49 years,Separated,Spanish,Intermediate professional education,Fair,No,No,No,No
+Region de Murcia,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Illes Balears,Male,16-34 years,Single,Foreign,University studies,Very good,No,No,No,No
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunitat Valenciana,Male,50-64 years,Single,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Galicia,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Pais Vasco,Male,80+ years,Widowed,Spanish,Higher professional education,Poor,Yes,Yes,Yes,Yes
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,No
+Aragon,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Canarias,Female,50-64 years,Divorced,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Region de Murcia,Female,35-49 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Illes Balears,Male,80+ years,Widowed,Foreign,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Extremadura,Female,65-80 years,Married,Spanish,Cannot read or write,Fair,Yes,No,Yes,No
+Principado de Asturias,Male,50-64 years,Separated,Spanish,Secondary 1st stage,Good,No,No,No,No
+Cantabria,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+La Rioja,Male,65-80 years,Married,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Ceuta,Male,35-49 years,Single,Spanish,Primary or equivalent,Good,No,No,No,No
+Melilla,Female,50-64 years,Married,Double nationality,Secondary 1st stage,Fair,No,No,No,No
+Andalucia,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Cataluna,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Comunidad de Madrid,Female,80+ years,Widowed,Spanish,University studies,Poor,Yes,Yes,Yes,No
+Comunitat Valenciana,Male,80+ years,Married,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Galicia,Male,50-64 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Pais Vasco,Female,65-80 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Castilla y Leon,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Aragon,Male,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Canarias,Female,35-49 years,Single,Spanish,University studies,Very good,No,No,No,No
+Castilla-La Mancha,Male,80+ years,Married,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Region de Murcia,Female,50-64 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Illes Balears,Male,16-34 years,Single,Foreign,Secondary 1st stage,Very good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Principado de Asturias,Male,65-80 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Cantabria,Female,50-64 years,Divorced,Spanish,Secondary 2nd stage,Fair,No,No,No,No
+La Rioja,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,No
+Comunidad Foral de Navarra,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Ceuta,Female,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Melilla,Male,35-49 years,Single,Double nationality,Secondary 1st stage,Good,No,No,No,No
+Andalucia,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Cataluna,Male,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,No,No,No
+Comunidad de Madrid,Female,50-64 years,Single,Foreign,University studies,Good,No,No,No,No
+Comunitat Valenciana,Female,80+ years,Widowed,Spanish,Incomplete primary,Very poor,Yes,Yes,Yes,Yes
+Galicia,Male,80+ years,Married,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Pais Vasco,Female,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Castilla y Leon,Male,65-80 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Aragon,Female,80+ years,Widowed,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,Yes
+Canarias,Male,50-64 years,Divorced,Spanish,Intermediate professional education,Good,No,No,No,No
+Castilla-La Mancha,Female,65-80 years,Married,Spanish,Primary or equivalent,Good,No,No,No,No
+Region de Murcia,Male,16-34 years,Single,Foreign,Secondary 2nd stage,Very good,No,No,No,No
+Illes Balears,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Cataluna,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Andalucia,Female,50-64 years,Single,Foreign,Primary or equivalent,Fair,No,Yes,Yes,No
+Comunitat Valenciana,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Galicia,Female,35-49 years,Divorced,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Pais Vasco,Male,16-34 years,Single,Double nationality,Higher professional education,Very good,No,No,No,No
+Castilla y Leon,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Aragon,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Canarias,Female,50-64 years,Separated,Foreign,Intermediate professional education,Good,No,No,No,No
+Principado de Asturias,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,35-49 years,Single,Spanish,Secondary 2nd stage,Good,No,No,No,No
+Region de Murcia,Female,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No
+Extremadura,Male,50-64 years,Divorced,Spanish,Primary or equivalent,Fair,No,No,Yes,No
+Cantabria,Female,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+La Rioja,Male,65-80 years,Married,Spanish,Secondary 1st stage,Good,No,No,No,No
+Comunidad Foral de Navarra,Female,35-49 years,Married,Foreign,Higher professional education,Very good,No,No,No,No
+Ceuta,Male,0-15 years,Single,Spanish,Incomplete primary,Good,No,No,No,No
+Melilla,Female,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Cataluna,Male,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Comunidad de Madrid,Female,65-80 years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,No
+Andalucia,Male,50-64 years,Married,Spanish,Secondary 1st stage,Fair,No,No,No,No
+Comunitat Valenciana,Female,80+ years,Single,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Galicia,Male,65-80 years,Married,Spanish,Intermediate professional education,Good,No,No,Yes,No
+Pais Vasco,Female,50-64 years,Divorced,Spanish,University studies,Very good,No,No,No,No
+Castilla y Leon,Male,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Aragon,Female,16-34 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Canarias,Male,35-49 years,Married,Spanish,Higher professional education,Good,No,No,No,No
+Principado de Asturias,Female,80+ years,Widowed,Spanish,Cannot read or write,Poor,Yes,Yes,Yes,Yes
+Castilla-La Mancha,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,No,Yes,Yes,No
+Illes Balears,Female,50-64 years,Single,Foreign,Secondary 1st stage,Good,No,No,No,No
+Region de Murcia,Male,16-34 years,Single,Spanish,Secondary 2nd stage,Very good,No,No,No,No
+Extremadura,Female,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Cantabria,Male,50-64 years,Separated,Spanish,University studies,Good,No,No,No,No
+La Rioja,Female,65-80 years,Married,Spanish,Secondary 1st stage,Fair,No,No,Yes,No
+Comunidad Foral de Navarra,Male,35-49 years,Single,Spanish,Intermediate professional education,Very good,No,No,No,No
+Ceuta,Female,16-34 years,Single,Spanish,University studies,Good,No,No,No,No
+Melilla,Male,50-64 years,Married,Double nationality,Secondary 2nd stage,Good,No,No,No,No
+Cataluna,Female,65-80 years,Married,Spanish,Primary or equivalent,Fair,No,Yes,Yes,No
+Comunidad de Madrid,Male,80+ years,Widowed,Spanish,Incomplete primary,Poor,Yes,Yes,Yes,Yes
+Andalucia,Female,16-34 years,Single,Spanish,Higher professional education,Very good,No,No,No,No
+Comunitat Valenciana,Male,50-64 years,Divorced,Foreign,Secondary 1st stage,Fair,No,No,No,No
+Galicia,Female,80+ years,Widowed,Spanish,Cannot read or write,Very poor,Yes,Yes,Yes,Yes
+Pais Vasco,Male,65-80 years,Married,Spanish,University studies,Good,No,No,No,No
+Castilla y Leon,Female,50-64 years,Married,Spanish,Intermediate professional education,Good,No,No,No,No
+Aragon,Male,80+ years,Widowed,Spanish,Primary or equivalent,Poor,Yes,Yes,Yes,Yes
+Canarias,Female,35-49 years,Single,Foreign,Secondary 2nd stage,Good,No,No,No,No
+Principado de Asturias,Male,65-80 years,Married,Spanish,Incomplete primary,Fair,Yes,Yes,Yes,No
+Castilla-La Mancha,Female,80+ years,Widowed,Spanish,Primary or equivalent,Very poor,Yes,Yes,Yes,Yes
+Illes Balears,Male,16-34 years,Single,Spanish,University studies,Very good,No,No,No,No

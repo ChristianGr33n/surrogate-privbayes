@@ -1,0 +1,140 @@
+{
+  "dataset_name": "EDAD Spanish Disability Survey (INE 2020/2023)",
+  "description": "Spanish Survey of Disability, Personal Autonomy, and Dependency Situations (EDAD) conducted by INE for persons in residential centers, capturing demographics, health status, and functional limitations.",
+  "target_column": "MOVI_21_1",
+  "columns": [
+    {
+      "name": "CCAA",
+      "description": "Autonomous Community of Spain (CCAA): Spanish autonomous community or autonomous city of residence.",
+      "dtype": "categorical",
+      "values": [
+        "Andalucia",
+        "Aragon",
+        "Principado de Asturias",
+        "Illes Balears",
+        "Canarias",
+        "Cantabria",
+        "Castilla y Leon",
+        "Castilla-La Mancha",
+        "Cataluna",
+        "Comunitat Valenciana",
+        "Extremadura",
+        "Galicia",
+        "Comunidad de Madrid",
+        "Region de Murcia",
+        "Comunidad Foral de Navarra",
+        "Pais Vasco",
+        "La Rioja",
+        "Ceuta",
+        "Melilla"
+      ]
+    },
+    {
+      "name": "SEXO",
+      "description": "Sex (SEXO): Sex of the surveyed person with a disability.",
+      "dtype": "categorical",
+      "values": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "name": "EDAD",
+      "description": "Age Group (EDAD): Age bracket of the surveyed person with a disability.",
+      "dtype": "ordinal",
+      "values": [
+        "0-15 years",
+        "16-34 years",
+        "35-49 years",
+        "50-64 years",
+        "65-80 years",
+        "80+ years"
+      ]
+    },
+    {
+      "name": "ECIVIL",
+      "description": "Marital Status (ECIVIL): Legal marital status of the surveyed person.",
+      "dtype": "categorical",
+      "values": [
+        "Single",
+        "Married",
+        "Widowed",
+        "Separated",
+        "Divorced"
+      ]
+    },
+    {
+      "name": "NACIO",
+      "description": "Nationality (NACIO): Citizenship or nationality status in Spain.",
+      "dtype": "categorical",
+      "values": [
+        "Spanish",
+        "Foreign",
+        "Double nationality"
+      ]
+    },
+    {
+      "name": "ESTUDIO",
+      "description": "Education Level (ESTUDIO): Highest level of formal education completed.",
+      "dtype": "ordinal",
+      "values": [
+        "Cannot read or write",
+        "Incomplete primary",
+        "Primary or equivalent",
+        "Secondary 1st stage",
+        "Secondary 2nd stage",
+        "Intermediate professional education",
+        "Higher professional education",
+        "University studies"
+      ]
+    },
+    {
+      "name": "D_1",
+      "description": "Self-Reported Health Status (D_1): General state of health reported for the individual.",
+      "dtype": "ordinal",
+      "values": [
+        "Very good",
+        "Good",
+        "Fair",
+        "Poor",
+        "Very poor"
+      ]
+    },
+    {
+      "name": "VISI_2_1",
+      "description": "Vision Difficulty (VISI_2_1): Whether the person has significant difficulty reading standard newspaper print.",
+      "dtype": "categorical",
+      "values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "name": "MOVI_21_1",
+      "description": "Indoor Mobility Difficulty (MOVI_21_1, target): Whether the person has significant difficulty walking or moving around inside the residential care center without aids or supervision.",
+      "dtype": "categorical",
+      "values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "name": "MOVI_22_1",
+      "description": "Outdoor Mobility Difficulty (MOVI_22_1): Whether the person has significant difficulty walking or moving around outside the residential care center without aids or supervision.",
+      "dtype": "categorical",
+      "values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "name": "MOVI_25_1",
+      "description": "Manual Dexterity Difficulty (MOVI_25_1): Whether the person has significant difficulty handling and moving objects using hands and arms without aids or supervision.",
+      "dtype": "categorical",
+      "values": [
+        "Yes",
+        "No"
+      ]
+    }
+  ]
+}

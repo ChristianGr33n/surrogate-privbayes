@@ -1,0 +1,33 @@
+\begin{table}[t]
+\centering
+\caption{Structural and Downstream Diagnostics at $\epsilon = 1.0$ (mean over 5 seeds). Bold marks the best differentially private method per regime (excluding non-private Oracle).}
+\label{tab:structural_diagnostics}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Regime & Method & True Edge MI Sum ($\uparrow$) & Mean CPT Cells & Jaccard vs. Oracle ($\uparrow$) & LR ROC-AUC ($\uparrow$) & HGB ROC-AUC ($\uparrow$) \\
+\midrule
+Adult Small-$N$ ($N = 1,500$) & Surrogate-LLM (Ours) & 2.3408 $\pm$ 0.0000 & 121.54 & 0.500 & 0.7422 & 0.7252 \\
+ & Public Proxy (Real) & \textbf{2.6156 $\pm$ 0.0000} & 91.08 & 0.484 & \textbf{0.7773} & \textbf{0.7628} \\
+ & PrivBayes (50/50) & 2.0867 $\pm$ 0.0884 & 85.40 & 0.254 & 0.6949 & 0.7303 \\
+ & PrivBayes (20/80) & 1.4393 $\pm$ 0.3993 & 78.43 & 0.188 & 0.6941 & 0.6866 \\
+ & Surrogate-Random & 1.0330 $\pm$ 0.4815 & 93.97 & 0.146 & 0.7293 & 0.7215 \\
+ & Oracle (Non-Private DAG) & 2.4685 $\pm$ 0.0000 & 118.15 & 1.000 & 0.7969 & 0.7652 \\
+\midrule
+Adult Large-$N$ ($N = 25,000$) & Surrogate-LLM (Ours) & 2.3130 $\pm$ 0.0000 & 121.54 & 0.406 & 0.8553 & 0.8504 \\
+ & Public Proxy (Real) & \textbf{2.6535 $\pm$ 0.0000} & 91.08 & 0.840 & \textbf{0.8983} & \textbf{0.8899} \\
+ & PrivBayes (50/50) & 2.4559 $\pm$ 0.1298 & 82.40 & 0.521 & 0.8754 & 0.8664 \\
+ & PrivBayes (20/80) & 2.3808 $\pm$ 0.1970 & 82.49 & 0.365 & 0.8440 & 0.8405 \\
+ & Surrogate-Random & 0.9531 $\pm$ 0.4913 & 93.97 & 0.129 & 0.8017 & 0.7956 \\
+ & Oracle (Non-Private DAG) & 2.5948 $\pm$ 0.0000 & 96.00 & 1.000 & 0.8834 & 0.8785 \\
+\midrule
+EDAD Survey ($N = 1,175$) & Surrogate-LLM (Ours) & 1.1479 $\pm$ 0.0000 & 81.36 & 0.545 & 0.7754 & 0.7418 \\
+ & Public Proxy (Real) & \textbf{1.2674 $\pm$ 0.0000} & 82.09 & 0.458 & \textbf{0.7933} & \textbf{0.7510} \\
+ & PrivBayes (50/50) & 1.0433 $\pm$ 0.1261 & 55.38 & 0.302 & 0.7693 & 0.7148 \\
+ & PrivBayes (20/80) & 0.9314 $\pm$ 0.2933 & 47.64 & 0.262 & 0.7301 & 0.7010 \\
+ & Surrogate-Random & 0.5463 $\pm$ 0.2600 & 48.75 & 0.181 & 0.6650 & 0.6609 \\
+ & Oracle (Non-Private DAG) & 1.3591 $\pm$ 0.0000 & 72.64 & 1.000 & 0.8310 & 0.8211 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

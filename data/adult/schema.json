@@ -1,0 +1,161 @@
+{
+  "dataset_name": "UCI Adult Income (Discretized)",
+  "description": "Public demographic and employment schema derived from US Census records for predicting annual income bracket.",
+  "target_column": "income",
+  "columns": [
+    {
+      "name": "age",
+      "description": "Age bracket of the individual in years (17-24, 25-34, 35-44, 45-54, 55-64, 65+).",
+      "dtype": "ordinal",
+      "values": [
+        "17-24",
+        "25-34",
+        "35-44",
+        "45-54",
+        "55-64",
+        "65+"
+      ]
+    },
+    {
+      "name": "workclass",
+      "description": "Broad employment sector or class of worker.",
+      "dtype": "categorical",
+      "values": [
+        "Private",
+        "Self-emp-not-inc",
+        "Self-emp-inc",
+        "Government",
+        "Without-pay-or-Never",
+        "Unknown"
+      ]
+    },
+    {
+      "name": "education",
+      "description": "Highest educational attainment level.",
+      "dtype": "ordinal",
+      "values": [
+        "Less-than-HS",
+        "HS-grad",
+        "Some-college-or-Assoc",
+        "Bachelors",
+        "Masters",
+        "Doctorate-or-Prof"
+      ]
+    },
+    {
+      "name": "marital_status",
+      "description": "Marital status category.",
+      "dtype": "categorical",
+      "values": [
+        "Married",
+        "Never-married",
+        "Divorced",
+        "Separated",
+        "Widowed"
+      ]
+    },
+    {
+      "name": "occupation",
+      "description": "Grouped occupational role category.",
+      "dtype": "categorical",
+      "values": [
+        "Exec-Managerial",
+        "Prof-Tech",
+        "Sales",
+        "Admin-Clerical",
+        "Craft-Machine-Transport",
+        "Service-Protective",
+        "Farming-Handlers",
+        "Unknown"
+      ]
+    },
+    {
+      "name": "relationship",
+      "description": "Role of the individual within the household.",
+      "dtype": "categorical",
+      "values": [
+        "Husband",
+        "Wife",
+        "Own-child",
+        "Not-in-family",
+        "Unmarried",
+        "Other-relative"
+      ]
+    },
+    {
+      "name": "race",
+      "description": "Self-reported racial category.",
+      "dtype": "categorical",
+      "values": [
+        "White",
+        "Black",
+        "Asian-Pac-Islander",
+        "Amer-Indian-Eskimo",
+        "Other"
+      ]
+    },
+    {
+      "name": "sex",
+      "description": "Biological sex.",
+      "dtype": "categorical",
+      "values": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "name": "capital_gain",
+      "description": "Annual capital gains bracket in USD: Zero (0), Low (1-4999), Medium (5000-14999), High (15000+).",
+      "dtype": "ordinal",
+      "values": [
+        "Zero",
+        "Low",
+        "Medium",
+        "High"
+      ]
+    },
+    {
+      "name": "capital_loss",
+      "description": "Annual capital losses bracket in USD: Zero (0), Low (1-1999), High (2000+).",
+      "dtype": "ordinal",
+      "values": [
+        "Zero",
+        "Low",
+        "High"
+      ]
+    },
+    {
+      "name": "hours_per_week",
+      "description": "Weekly working hours bracket: Part-time (<35), Full-time (35-40), Overtime (41-55), Heavy-overtime (56+).",
+      "dtype": "ordinal",
+      "values": [
+        "Part-time",
+        "Full-time",
+        "Overtime",
+        "Heavy-overtime"
+      ]
+    },
+    {
+      "name": "native_country",
+      "description": "Country or geographic region of origin.",
+      "dtype": "categorical",
+      "values": [
+        "United-States",
+        "North-America-Other",
+        "Latin-America",
+        "Europe",
+        "Asia",
+        "Other-Unknown"
+      ]
+    },
+    {
+      "name": "income",
+      "description": "Target annual income indicator (<=50K or >50K USD).",
+      "dtype": "categorical",
+      "values": [
+        "<=50K",
+        ">50K"
+      ]
+    }
+  ]
+}

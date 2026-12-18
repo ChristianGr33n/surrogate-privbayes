@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Adult Large-$N$ ($N_{\mathrm{train}}=25,000$, $N_{\mathrm{test}}=10,000$): Mean All-Pairs 2-Way TVD ($\downarrow$) and Downstream LR ROC-AUC ($\uparrow$) across $\epsilon$ (mean $\pm$ std over 5 seeds). Bold marks the best differentially private method per column (excluding non-private Oracle).}
+\label{tab:adult_large}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Method & $\epsilon = 0.2$ & $\epsilon = 0.5$ & $\epsilon = 1.0$ & $\epsilon = 2.0$ & $\epsilon = 4.0$ & $\epsilon = 8.0$ \\
+\midrule
+\multicolumn{7}{l}{\textit{Panel A: Mean All-Pairs 2-Way Marginal TVD ($\downarrow$)}} \\
+\midrule
+Surrogate-LLM (Ours) & 0.1679 $\pm$ 0.0112 & 0.0875 $\pm$ 0.0067 & 0.0562 $\pm$ 0.0024 & 0.0409 $\pm$ 0.0012 & 0.0342 $\pm$ 0.0007 & 0.0314 $\pm$ 0.0007 \\
+Public Proxy (Real) & \textbf{0.1231 $\pm$ 0.0083} & \textbf{0.0622 $\pm$ 0.0025} & \textbf{0.0394 $\pm$ 0.0011} & \textbf{0.0287 $\pm$ 0.0006} & \textbf{0.0240 $\pm$ 0.0004} & \textbf{0.0222 $\pm$ 0.0002} \\
+PrivBayes (50/50) & 0.1901 $\pm$ 0.0126 & 0.1002 $\pm$ 0.0080 & 0.0615 $\pm$ 0.0035 & 0.0394 $\pm$ 0.0022 & 0.0300 $\pm$ 0.0024 & 0.0257 $\pm$ 0.0016 \\
+PrivBayes (20/80) & 0.1466 $\pm$ 0.0446 & 0.0738 $\pm$ 0.0030 & 0.0484 $\pm$ 0.0066 & 0.0331 $\pm$ 0.0012 & 0.0260 $\pm$ 0.0015 & 0.0239 $\pm$ 0.0013 \\
+Surrogate-Random & 0.1245 $\pm$ 0.0267 & 0.0854 $\pm$ 0.0231 & 0.0703 $\pm$ 0.0213 & 0.0623 $\pm$ 0.0203 & 0.0586 $\pm$ 0.0189 & 0.0569 $\pm$ 0.0178 \\
+Oracle (Non-Private DAG) & 0.1267 $\pm$ 0.0129 & 0.0640 $\pm$ 0.0061 & 0.0407 $\pm$ 0.0023 & 0.0291 $\pm$ 0.0009 & 0.0240 $\pm$ 0.0004 & 0.0220 $\pm$ 0.0004 \\
+\midrule
+\multicolumn{7}{l}{\textit{Panel B: Downstream LR ROC-AUC ($\uparrow$, Real-Data Ceiling = 0.9076)}} \\
+\midrule
+Surrogate-LLM (Ours) & 0.8340 $\pm$ 0.0093 & 0.8505 $\pm$ 0.0095 & 0.8553 $\pm$ 0.0053 & 0.8570 $\pm$ 0.0019 & 0.8565 $\pm$ 0.0029 & 0.8579 $\pm$ 0.0033 \\
+Public Proxy (Real) & \textbf{0.8709 $\pm$ 0.0096} & \textbf{0.8922 $\pm$ 0.0040} & \textbf{0.8983 $\pm$ 0.0023} & \textbf{0.9001 $\pm$ 0.0016} & \textbf{0.9003 $\pm$ 0.0011} & \textbf{0.9004 $\pm$ 0.0008} \\
+PrivBayes (50/50) & 0.7681 $\pm$ 0.0586 & 0.8512 $\pm$ 0.0187 & 0.8754 $\pm$ 0.0081 & 0.8824 $\pm$ 0.0079 & 0.8853 $\pm$ 0.0050 & 0.8859 $\pm$ 0.0044 \\
+PrivBayes (20/80) & 0.7760 $\pm$ 0.0310 & 0.8343 $\pm$ 0.0376 & 0.8440 $\pm$ 0.0192 & 0.8797 $\pm$ 0.0081 & 0.8842 $\pm$ 0.0081 & 0.8853 $\pm$ 0.0045 \\
+Surrogate-Random & 0.7974 $\pm$ 0.0376 & 0.8017 $\pm$ 0.0496 & 0.8017 $\pm$ 0.0480 & 0.8032 $\pm$ 0.0485 & 0.8045 $\pm$ 0.0500 & 0.8045 $\pm$ 0.0495 \\
+Oracle (Non-Private DAG) & 0.8669 $\pm$ 0.0091 & 0.8816 $\pm$ 0.0058 & 0.8834 $\pm$ 0.0043 & 0.8844 $\pm$ 0.0033 & 0.8846 $\pm$ 0.0025 & 0.8849 $\pm$ 0.0020 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

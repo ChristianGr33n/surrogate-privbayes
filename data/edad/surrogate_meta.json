@@ -1,0 +1,47 @@
+{
+  "dataset": "edad",
+  "llm_csv_path": "data/edad/surrogate_llm.csv",
+  "uniform_csv_path": "data/edad/surrogate_uniform.csv",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 1.0,
+  "batch_size": 50,
+  "seed": 42,
+  "n_rows": 1000,
+  "api_calls": 29,
+  "total_attempted_rows": 1000,
+  "valid_rows_accepted": 1000,
+  "invalid_rows_rejected": 0,
+  "invalid_row_rejection_rate": 0.0,
+  "unique_row_ratio_llm": 0.757,
+  "unique_row_ratio_uniform": 1.0,
+  "mean_pairwise_mi_llm": 0.25092882579435505,
+  "mean_pairwise_mi_uniform": 0.008004801025913682,
+  "top5_mi_pairs_llm": [
+    {
+      "col_a": "EDAD",
+      "col_b": "ECIVIL",
+      "mi": 0.7351705488499829
+    },
+    {
+      "col_a": "EDAD",
+      "col_b": "D_1",
+      "mi": 0.7205772801909289
+    },
+    {
+      "col_a": "ECIVIL",
+      "col_b": "D_1",
+      "mi": 0.5383663806882626
+    },
+    {
+      "col_a": "D_1",
+      "col_b": "MOVI_22_1",
+      "mi": 0.5157147020358832
+    },
+    {
+      "col_a": "D_1",
+      "col_b": "MOVI_21_1",
+      "mi": 0.50869444479665
+    }
+  ],
+  "from_cache": false
+}

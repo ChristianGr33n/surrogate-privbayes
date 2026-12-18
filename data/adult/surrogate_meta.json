@@ -1,0 +1,47 @@
+{
+  "dataset": "adult",
+  "llm_csv_path": "data/adult/surrogate_llm.csv",
+  "uniform_csv_path": "data/adult/surrogate_uniform.csv",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 1.0,
+  "batch_size": 50,
+  "seed": 42,
+  "n_rows": 1000,
+  "api_calls": 27,
+  "total_attempted_rows": 1000,
+  "valid_rows_accepted": 1000,
+  "invalid_rows_rejected": 0,
+  "invalid_row_rejection_rate": 0.0,
+  "unique_row_ratio_llm": 0.534,
+  "unique_row_ratio_uniform": 1.0,
+  "mean_pairwise_mi_llm": 0.1553579929205104,
+  "mean_pairwise_mi_uniform": 0.007251905807853465,
+  "top5_mi_pairs_llm": [
+    {
+      "col_a": "marital_status",
+      "col_b": "relationship",
+      "mi": 0.8416642351063247
+    },
+    {
+      "col_a": "education",
+      "col_b": "occupation",
+      "mi": 0.6931800168038672
+    },
+    {
+      "col_a": "age",
+      "col_b": "marital_status",
+      "mi": 0.47738694435736034
+    },
+    {
+      "col_a": "age",
+      "col_b": "hours_per_week",
+      "mi": 0.46284770257242014
+    },
+    {
+      "col_a": "age",
+      "col_b": "relationship",
+      "mi": 0.4485239727908533
+    }
+  ],
+  "from_cache": false
+}
